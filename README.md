@@ -13,11 +13,12 @@ Currently exploring the reconstruction and preservation of classic game engines,
 ### Areas of interest
 
 - Software archaeology & reverse engineering
-- Game engine architecture
+- Game engine reimplementation
 - Emergent and systemic game design
-- Technological history & digital preservation
-- Philosophy of technology
-- Linux & open-source software
+- Digital preservation & technological history
+- Philosophy of technology & accelerationism
+- Occultism & esotericism
+- Victorian literature, steampunk & cyberpunk
 
 ### Environment
 
