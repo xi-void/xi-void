@@ -1,8 +1,8 @@
 # xi-void
 
-Exploring, reconstructing and extending legacy software.
+Interested in old software, complex systems, technological history and philosophy.
 
-Interested in preserving classic game systems, understanding their internal mechanics and liberating them from obsolete technical constraints.
+Currently exploring the reconstruction and preservation of classic game engines, with a particular interest in the mechanics and design philosophies of late 1990s and early 2000s RPGs.
 
 ### Current projects
 
@@ -12,11 +12,12 @@ Interested in preserving classic game systems, understanding their internal mech
 
 ### Areas of interest
 
-- Reverse engineering & software archaeology
-- Game engine reimplementation
-- Emergent RPG systems
-- Linux-native software
-- Digital preservation
+- Software archaeology & reverse engineering
+- Game engine architecture
+- Emergent and systemic game design
+- Technological history & digital preservation
+- Philosophy of technology
+- Linux & open-source software
 
 ### Environment
 
